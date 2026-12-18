@@ -1,0 +1,19 @@
+name: Deck correction
+description: A date, place, caption, or wording in the deck looks wrong
+title: "[deck] "
+labels: []
+body:
+  - type: textarea
+    id: where
+    attributes:
+      label: Where
+      description: Slide topic or the sentence you mean. A slide number helps when you have the file open.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should change
+      description: The source you are using, if you have one.
+    validations:
+      required: true

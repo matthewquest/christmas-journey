@@ -1,0 +1,28 @@
+id: christmas-journey
+title: A Christmas Journey
+locale: en
+format: widescreen
+status: reference-specimen
+skill: null
+current: v15
+versions:
+  - id: v15
+    slides: 15
+    file: Christmas_Journey_15_Stops_v15_Professional_Layout_Final.pptx
+    bytes: 95466058
+    notes: First published file. Later slides repeat earlier section titles, so a slide number is not one stop.
+sections:
+  - The Christmas Season
+  - Counting Down to Christmas
+  - Santa Claus
+  - The Christmas Tree
+  - Ornaments & Keepsakes
+  - Wreaths & Garlands
+  - Christmas Markets
+  - Carols & Festive Lights
+  - Food & Togetherness
+  - The Sleigh & Reindeer
+  - Rudolph
+  - Chimneys & Stockings
+  - Gifts & Greetings
+  - Christmas Around the World

@@ -1,0 +1,19 @@
+name: Attribution
+description: You recognize an image, or a credit in ATTRIBUTION.md is missing or wrong
+title: "[credit] "
+labels: []
+body:
+  - type: textarea
+    id: image
+    attributes:
+      label: Which picture
+      description: Use the caption from ATTRIBUTION.md if it is already listed.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source and license
+      description: Link, creator, and the license or public-domain status if you know it.
+    validations:
+      required: true
