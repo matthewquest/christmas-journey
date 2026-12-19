@@ -1,4 +1,4 @@
-# ![A Christmas Journey](docs/assets/journey.svg)
+# ![A Christmas Journey — cinematic PowerPoint presentation](docs/assets/Christmas-Journey-Hero-Borderless.png)
 
 <div align="center">
 
