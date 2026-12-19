@@ -1,13 +1,13 @@
 # A Christmas Journey
 
-[Download PowerPoint (v15 · 91 MiB)](https://github.com/matthewquest/christmas-journey/raw/refs/heads/main/decks/christmas-journey/Christmas_Journey_15_Stops_v15_Professional_Layout_Final.pptx) · [Back to the project](../../README.md)
+[Download PowerPoint (v15.1 · 91 MiB)](https://github.com/matthewquest/christmas-journey/raw/refs/heads/main/decks/christmas-journey/christmas-journey.pptx) · [Back to the project](../../README.md)
 
 ## Slide index
 
 | # | Slide title | What to look for |
 | ---: | :--- | :--- |
 | 01 | The Christmas Season | Christmas Eve and Christmas Day |
-| 02 | Counting Down to Christmas | A Swedish tea calendar |
+| 02 | Counting Down to Christmas | A tea-filled Advent calendar |
 | 03 | Santa Claus | Dutch Sinterklaas and an 1881 drawing by Thomas Nast |
 | 04 | The Christmas Tree | Queen Victoria and Prince Albert’s tree in an 1848 print |
 | 05 | Ornaments & Keepsakes | Paper stars, glass baubles and painted wood |
@@ -24,9 +24,9 @@
 
 ## File details
 
-- **PowerPoint** · English · 16:9 · 95,466,058 bytes
+- **PowerPoint** · English · 16:9 · 95,530,837 bytes
 - **Fonts** · Avenir Next, Baskerville
-- **SHA-256** · `069fb1663b44e56b1530b0dc7415c597711a70e74a729620f9b82d9780560829`
+- **SHA-256** · `c1859112726a537e6b698d2eb6f69b0bd32b1db2fe0ad3ae52832b2e8003a858`
 
 The index follows the main title shown during playback. Adjacent slides share some text and artwork.
 
