@@ -28,3 +28,18 @@ The [homepage](README.md) previews slides 4, 10 and 13 from the PowerPoint file.
 | 14 | Parol | The Philippines. Parol lanterns | Unknown |
 | 14 | Summer Christmas | Australia. Bondi Beach, Christmas Day 2003 | Unknown |
 | 15 | Meal | A shared Christmas meal. Photograph by Nicole Michalou | Unknown |
+
+## Source research (2026-12-19)
+
+The following are candidate source records located by matching the captions and historical works. The licenses below apply to the linked source files, not automatically to the embedded images. Exact image matching and any crop/modification notices remain pending. The original Rights column therefore remains unchanged until confirmed.
+
+| Slide | Candidate source | Creator | Source rights |
+| ---: | --- | --- | --- |
+| 01 | [Charlottenburg Nativity, 2013](https://commons.wikimedia.org/wiki/File:Chbg_Nativity_12_13.jpg) | Miriam Guterland; nativity by Dieter Piroth | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) for photograph; underlying artwork rights may differ |
+| 03 | [Oude Pekela Sinterklaas, 2019](https://commons.wikimedia.org/wiki/File:Sinterklaas_outside_of_the_De_Helling_shopping_centre,_Oude_Pekela_(2019)_01.jpg) | Donald Trung Quoc Don | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); exact photograph or replacement pending |
+| 03 | [Merry Old Santa Claus, 1881](https://commons.wikimedia.org/wiki/File:Merry_Old_Santa_Claus,_by_Thomas_Nast,_1881.jpg) | Thomas Nast | Public domain |
+| 04 | [Christmas Tree at Windsor Castle, 1848](https://commons.wikimedia.org/wiki/File:The_Christmas_Tree_at_Windsor_Castle,_by_J._L._Williams_-_ILN_1848_(cropped).jpg) | J. L. Williams, Illustrated London News | Public domain historical work |
+| 13 | [Christmas card, 1843](https://commons.wikimedia.org/wiki/File:ColeXmascard.jpg) | John Callcott Horsley; V&A source | Public domain |
+| 14 | [Bondi Beach, 25 December 2003](https://commons.wikimedia.org/wiki/File:Bondi_Beach_(2049731493).jpg) | Phil Whitehouse | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+
+Priority outstanding: identify exact embedded images, record modifications and required attribution, and verify permission or another lawful basis for the Rudolph book image and all remaining unidentified media before redistribution. This research is not a clearance of the deck.
