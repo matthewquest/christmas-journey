@@ -1,5 +1,9 @@
 # Changelog
 
+## v15.1
+
+- Published the revised 15-slide presentation as `christmas-journey.pptx` with updated imagery and checksum.
+
 ## Project updates
 
 - Refined the homepage to explain native animation, layered scenery and presenter-controlled pacing.
