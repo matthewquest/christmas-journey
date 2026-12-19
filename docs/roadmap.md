@@ -6,6 +6,10 @@
 
 ## Next steps
 
+- Synchronize the revised deck, preview, manifest, checksum and slide index before publishing a new edition.
+- Verify font availability and playback on desktop PowerPoint for macOS and Windows.
+- Publish a versioned release only after media rights and playback checks are complete.
+
 - Verify the original sources and usage terms for the images in [ATTRIBUTION.md](../ATTRIBUTION.md).
 - Review the usage terms for each image before expanding the [preview gallery](../README.md).
 
