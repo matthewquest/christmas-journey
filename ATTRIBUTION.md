@@ -43,3 +43,9 @@ The following are candidate source records located by matching the captions and 
 | 14 | [Bondi Beach, 25 December 2003](https://commons.wikimedia.org/wiki/File:Bondi_Beach_(2049731493).jpg) | Phil Whitehouse | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 
 Priority outstanding: identify exact embedded images, record modifications and required attribution, and verify permission or another lawful basis for the Rudolph book image and all remaining unidentified media before redistribution. This research is not a clearance of the deck.
+
+## Rudolph archival reference
+
+- Slide 11: [Rudolph’s Story: Dear to Many, Year After Year](https://home.dartmouth.edu/news/2016/12/rudolphs-story-dear-many-year-after-year), Dartmouth, December 20, 2016. The article credits its original-book photograph to Robert Gill and identifies the Rauner Special Collections Library collection. Exact embedded photograph matching remains pending.
+- Historical context: [Rudolph at Fifty](https://www.dartmouth.edu/library/Library_Bulletin/Nov1989/LB-N89-KCramer.html), Dartmouth College Library Bulletin.
+- The archival illustration is included for historical discussion. It is excluded from the project's CC BY 4.0 license; redistribution permission has not been verified.
