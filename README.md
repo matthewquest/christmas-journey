@@ -18,9 +18,11 @@ Follow Santa's sleigh through snowy villages, festive markets and moonlit mounta
 
 ## A journey, not just a slideshow
 
-![Slide 10: Santa's sleigh takes flight above snowy mountains at dusk.](docs/assets/sleigh-and-reindeer.jpg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/matthewquest/christmas-journey/main/docs/assets/Christmas-Journey-Preview-v2%20%282%29.gif" width="960" alt="Animated PowerPoint preview: Santa and his reindeer travel through festive scenery and fly into the Christmas night.">
+</p>
 
-<p align="center"><em>From snowy roads to a moonlit sky — a scene from the actual PowerPoint.</em></p>
+<p align="center"><em>Experience the Christmas magic — a looping preview captured from the actual PowerPoint slideshow.</em></p>
 
 The story unfolds through connected scenes rather than isolated slides. Santa and his reindeer carry the audience from one Christmas tradition to the next, with moments to stop, discover and continue.
 
