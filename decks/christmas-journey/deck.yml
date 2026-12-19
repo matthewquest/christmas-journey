@@ -4,8 +4,14 @@ locale: en
 format: widescreen
 status: published
 skill: null
-current: v15
+current: v15.1
 versions:
+  - id: v15.1
+    slides: 15
+    file: christmas-journey.pptx
+    bytes: 95530837
+    sha256: c1859112726a537e6b698d2eb6f69b0bd32b1db2fe0ad3ae52832b2e8003a858
+    notes: Revised presentation with updated imagery.
   - id: v15
     slides: 15
     file: Christmas_Journey_15_Stops_v15_Professional_Layout_Final.pptx
