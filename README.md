@@ -4,7 +4,7 @@
 
 ### A little Christmas magic, built in PowerPoint.
 
-Follow Santa's sleigh through snowy villages, festive markets and moonlit mountains — an animated presentation celebrating Christmas traditions around the world.
+Follow Santa’s sleigh through snowy villages, festive markets and moonlit mountains in a cinematic Christmas journey. Native PowerPoint animations, layered artwork and presenter-controlled pacing bring the story to life.
 
 **15 slides · Native PowerPoint animation · English · 16:9**
 
@@ -19,10 +19,10 @@ Follow Santa's sleigh through snowy villages, festive markets and moonlit mounta
 ## A journey, not just a slideshow
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/matthewquest/christmas-journey/main/docs/assets/Christmas-Journey-Preview-v2%20%282%29.gif" width="960" alt="Animated PowerPoint preview: Santa and his reindeer travel through festive scenery and fly into the Christmas night.">
+  <img src="https://raw.githubusercontent.com/matthewquest/christmas-journey/main/docs/assets/Christmas-Journey-Preview-v2%20%282%29.gif" width="640" alt="Animated PowerPoint preview: Santa and his reindeer travel through festive scenery and fly into the Christmas night.">
 </p>
 
-<p align="center"><em>Experience the Christmas magic — a looping preview captured from the actual PowerPoint slideshow.</em></p>
+<p align="center"><em>Experience the Christmas magic — a looping preview captured from a PowerPoint slideshow of a revised working copy. The downloadable edition is listed below.</em></p>
 
 The story unfolds through connected scenes rather than isolated slides. Santa and his reindeer carry the audience from one Christmas tradition to the next, with moments to stop, discover and continue.
 
@@ -30,11 +30,11 @@ The story unfolds through connected scenes rather than isolated slides. Santa an
 
 | Design approach | What makes it special |
 | :--- | :--- |
-| **Continuous storytelling** | Connected environments carry the story across slides. |
-| **Layered scenery** | Foreground and background elements create a sense of depth and movement. |
-| **Character animation** | Santa, the sleigh and reindeer become part of the storytelling. |
-| **Presentation-led pacing** | Advance through the journey and pause to explore each tradition. |
-| **Editable PowerPoint** | Explore the slide objects and animation design in the original PPTX. |
+| **Continuous visual storytelling** | Connected environments carry the story across slides. |
+| **Multi-layer scenery & parallax** | Foreground and background elements create a sense of depth and movement. |
+| **Character & object animation** | Santa, the sleigh and reindeer become part of the storytelling. |
+| **Presenter-controlled pacing** | Advance through the journey and pause to explore each tradition. |
+| **Editable PowerPoint** | Edit slide text, layout and animation settings in PowerPoint. Illustrations and photographs remain image assets. |
 
 ## Postcards from the journey
 
@@ -64,7 +64,7 @@ The story unfolds through connected scenes rather than isolated slides. Santa an
 2. Open it in desktop Microsoft PowerPoint.
 3. Choose **Slide Show → From Beginning** and advance through the scenes.
 
-For the intended experience, use desktop PowerPoint rather than a static preview. Playback and font appearance may vary by application and platform; cross-platform compatibility has not been fully verified.
+For the intended experience, use desktop Microsoft PowerPoint rather than a browser preview. The deck uses Avenir Next and Baskerville; install or obtain these fonts lawfully if they are unavailable on your system. Font substitution may affect layout. Playback and cross-platform compatibility have not been fully verified.
 
 | File details | |
 | :--- | :--- |
@@ -79,7 +79,7 @@ For the intended experience, use desktop PowerPoint rather than a static preview
 
 ## Behind the design
 
-A Christmas Journey explores the possibilities of motion, atmosphere and visual storytelling in presentation design. It is shared as a design specimen for people who enjoy exploring how PowerPoint can move.
+A Christmas Journey explores motion design, visual storytelling and presenter-controlled interaction. Layered environments, character animation and connected scene transitions bring a storybook atmosphere to an editable presentation. Shared with the global design community as an exploration of what PowerPoint can do.
 
 Created by [Matthew](https://github.com/matthewquest).
 
@@ -89,7 +89,7 @@ Created by [Matthew](https://github.com/matthewquest).
 
 > [A Christmas Journey, v15](https://github.com/matthewquest/christmas-journey) by the project contributors · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-**Third-party media in the slides and previews have separate terms.** Some rights remain unverified. Check the [image credits](ATTRIBUTION.md) and [notice](NOTICE) before redistributing the deck or reusing its pictures.
+**Third-party media in the slides and previews have separate terms.** Some rights remain unverified. Check the [image credits](ATTRIBUTION.md) and [notice](NOTICE) before redistributing the deck or reusing its pictures. The project does not grant blanket permission to redistribute third-party media, including those visible in the animated preview.
 
 [Report a correction](https://github.com/matthewquest/christmas-journey/issues/new?template=deck-correction.yml) · [Add a credit](https://github.com/matthewquest/christmas-journey/issues/new?template=attribution.yml) · [Contribute](.github/CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Roadmap](docs/roadmap.md)
 
