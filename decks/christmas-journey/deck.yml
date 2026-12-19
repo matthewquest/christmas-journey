@@ -12,12 +12,6 @@ versions:
     bytes: 95530837
     sha256: c1859112726a537e6b698d2eb6f69b0bd32b1db2fe0ad3ae52832b2e8003a858
     notes: Revised presentation with updated imagery.
-  - id: v15
-    slides: 15
-    file: Christmas_Journey_15_Stops_v15_Professional_Layout_Final.pptx
-    bytes: 95466058
-    sha256: 069fb1663b44e56b1530b0dc7415c597711a70e74a729620f9b82d9780560829
-    notes: 14 sections followed by the closing slide, Merry Christmas.
 sections:
   - The Christmas Season
   - Counting Down to Christmas
