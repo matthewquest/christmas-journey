@@ -2,7 +2,7 @@ id: christmas-journey
 title: A Christmas Journey
 locale: en
 format: widescreen
-status: reference-specimen
+status: published
 skill: null
 current: v15
 versions:
@@ -10,7 +10,8 @@ versions:
     slides: 15
     file: Christmas_Journey_15_Stops_v15_Professional_Layout_Final.pptx
     bytes: 95466058
-    notes: First published file. Later slides repeat earlier section titles, so a slide number is not one stop.
+    sha256: 069fb1663b44e56b1530b0dc7415c597711a70e74a729620f9b82d9780560829
+    notes: 14 sections followed by the closing slide, Merry Christmas.
 sections:
   - The Christmas Season
   - Counting Down to Christmas

@@ -1,45 +1,16 @@
-name: Check repository
+name: Check deck and documentation
 
-on:
-  push:
-  pull_request:
+on: [push, pull_request]
+
+permissions:
+  contents: read
 
 jobs:
-  deck:
+  check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Published deck is a PowerPoint file under the GitHub size limit
-        run: |
-          python3 - << 'PY'
-          import os, sys, zipfile
-          from pathlib import Path
-
-          root = Path(".")
-          deck = root / "decks/christmas-journey/Christmas_Journey_15_Stops_v15_Professional_Layout_Final.pptx"
-          limit = 99 * 1024 * 1024
-          if not deck.is_file():
-              sys.exit(f"missing {deck}")
-          size = deck.stat().st_size
-          if size >= limit:
-              sys.exit(f"{deck} is {size} bytes. GitHub rejects files at 100 MB.")
-          with zipfile.ZipFile(deck) as package:
-              names = package.namelist()
-          if "ppt/presentation.xml" not in names:
-              sys.exit("file is not a PowerPoint package")
-          slides = [n for n in names if n.startswith("ppt/slides/slide") and n.endswith(".xml")]
-          if len(slides) != 15:
-              sys.exit(f"expected 15 slide parts, found {len(slides)}")
-          manifest = (root / "decks/christmas-journey/deck.yml").read_text()
-          if "Christmas_Journey_15_Stops_v15_Professional_Layout_Final.pptx" not in manifest:
-              sys.exit("deck.yml does not point at the v15 file")
-          if "skill: null" not in manifest:
-              sys.exit("deck.yml skill pointer changed without a matching review of this check")
-          oversized = []
-          for path in root.rglob("*"):
-              if path.is_file() and path.stat().st_size >= limit:
-                  oversized.append(f"{path} ({path.stat().st_size})")
-          if oversized:
-              sys.exit("files at or over 99 MB:\n" + "\n".join(oversized))
-          print(f"ok {size} bytes, {len(slides)} slides")
-          PY
+        with:
+          persist-credentials: false
+      - name: Verify PowerPoint, checksum and links
+        run: ruby .github/check.rb

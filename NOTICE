@@ -11,7 +11,3 @@ The license text itself is the Creative Commons legal code in `LICENSE`. Creativ
 Photographs, prints, book pages, and other embedded media stay under their own copyrights and licenses. Captions found inside the v15 deck are listed in `ATTRIBUTION.md`. A caption is not a license, and this project does not claim the right to relicense those files.
 
 If you need a deck you can legally adapt or redistribute as a whole, treat v15 as a published specimen to read and present, and replace third-party images with works you have rights to.
-
-## Forthcoming skill
-
-Instructions and scripts added later under `.cursor/skills/` are intended to be MIT-licensed, and will say so in that directory when they are added. They are not in this repository yet.

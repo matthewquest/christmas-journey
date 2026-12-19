@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="372" viewBox="0 0 1440 372" role="img" aria-labelledby="title desc">
+  <title id="title">A Christmas Journey</title>
+  <desc id="desc">A gold star over a snowy village with fir trees and warmly lit windows.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#102e35"/><stop offset=".58" stop-color="#174748"/><stop offset="1" stop-color="#548181"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffe3a0" stop-opacity=".28"/><stop offset="1" stop-color="#f7d28a" stop-opacity="0"/>
+    </radialGradient>
+    <path id="star" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14" fill="#ffdfa0"/>
+    <pattern id="snow" width="331" height="189" patternUnits="userSpaceOnUse">
+      <g fill="#fff8e4">
+        <circle cx="72" cy="48" r="1.6"/><circle cx="160" cy="133" r="1.2"/><circle cx="283" cy="68" r="1.2"/>
+        <g opacity=".5">
+          <circle cx="29" cy="101" r="2"/><circle cx="129" cy="9" r="1"/><circle cx="252" cy="159" r="1.5"/>
+          <circle cx="175" cy="84" r="1.4"/><circle cx="316" cy="24" r="1.8"/><circle cx="74" cy="181" r="1"/>
+          <circle cx="102" cy="105" r="1"/><circle cx="215" cy="36" r="1"/><circle cx="302" cy="114" r="1"/>
+        </g>
+      </g>
+    </pattern>
+    <path id="fir" d="M0 0L-15 37-8 34-23 61-14 57-31 86-21 83-39 112-3 106-3 120H3V106L38 112 20 82 31 86 14 56 22 61 8 34 15 37Z"/>
+    <g id="grove">
+      <use xlink:href="#fir" transform="translate(0 32) scale(.74)"/>
+      <use xlink:href="#fir" x="33"/>
+      <use xlink:href="#fir" transform="translate(65 50) scale(.6)"/>
+      <use xlink:href="#fir" transform="translate(96 14) scale(.9)"/>
+      <use xlink:href="#fir" transform="translate(125 39) scale(.7)"/>
+    </g>
+    <g id="house">
+      <path d="M0 30L30 0H75L99 31V66H0Z" fill="#12353c"/>
+      <path d="M0 30L30 0 55 30V66H0Z" fill="#a44a38"/>
+      <path d="M-6 32L25-4H78L106 32H54L28 6 3 32Z" fill="#fff5db"/>
+      <path d="M69 5V-12H79V15Z" fill="#924332"/>
+      <path d="M13 37H24V51H13ZM34 37H45V51H34ZM65 38H74V51H65ZM81 38H90V51H81Z" fill="#ffcf75"/>
+      <circle cx="29" cy="22" r="5" fill="#ffe9a7"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1440V372H0Z"/>
+  <path fill="url(#snow)" d="M0 0H1440V340H0Z"/>
+  <g transform="translate(720 75)">
+    <circle r="77" fill="url(#halo)"/>
+    <path stroke="#deb974" stroke-width="1.5" d="M-118 0H-42M42 0H118M-13-13L13 13M-13 13L13-13"/>
+    <use xlink:href="#star" transform="scale(2.35)"/>
+  </g>
+  <use xlink:href="#star" x="202" y="107"/><use xlink:href="#star" x="1292" y="72"/>
+  <use xlink:href="#star" transform="translate(1185 182) scale(.65)"/>
+  <use xlink:href="#star" transform="translate(347 64) scale(.55)"/>
+  <text x="720" y="196" text-anchor="middle" font-family="Baskerville,Georgia,'Times New Roman',serif" font-size="100" fill="#fff8e6">A Christmas Journey</text>
+  <path d="M0 193Q164 219 329 279T652 305Q849 250 1038 288T1440 163V372H0Z" fill="#668d8e"/>
+  <path d="M0 249Q264 210 540 297T1136 273L1440 218V372H0Z" fill="#aac5c0"/>
+  <g fill="#366664">
+    <use xlink:href="#grove" transform="translate(142 191) scale(.86)"/>
+    <use xlink:href="#grove" transform="translate(251 225) scale(.75)"/>
+    <use xlink:href="#grove" transform="translate(352 254) scale(.55)"/>
+    <use xlink:href="#grove" transform="translate(993 248) scale(.6)"/>
+    <use xlink:href="#grove" transform="translate(1138 201) scale(.84)"/>
+    <use xlink:href="#grove" transform="translate(1242 165)"/>
+  </g>
+  <path d="M0 308Q223 253 540 311T1094 285T1440 265V372H0Z" fill="#e1ede5"/>
+  <use xlink:href="#house" transform="translate(414 256) scale(.72)"/>
+  <use xlink:href="#house" transform="translate(944 264) scale(.7)"/>
+  <use xlink:href="#house" transform="translate(1082 233) scale(1.06)"/>
+  <g fill="#194646">
+    <use xlink:href="#grove" transform="translate(66 130) scale(1.65)"/>
+    <use xlink:href="#grove" transform="translate(287 210)"/>
+    <use xlink:href="#grove" transform="translate(1204 182) scale(1.23)"/>
+    <use xlink:href="#fir" transform="translate(1048 212) scale(.79)"/>
+  </g>
+  <path d="M0 294Q247 279 513 334Q727 378 978 310Q1203 259 1440 314V372H0Z" fill="#fffaec"/>
+  <path d="M0 351Q278 278 607 350Q770 386 1140 329T1440 319V372H0Z" fill="#d0e0db"/>
+  <g fill="#0d3236">
+    <use xlink:href="#grove" transform="translate(-146 36) scale(2.93)"/>
+    <use xlink:href="#fir" transform="translate(165 166) scale(1.71)"/>
+    <use xlink:href="#grove" transform="translate(1580 64) scale(-2.62 2.62)"/>
+    <use xlink:href="#fir" transform="translate(1288 149) scale(1.85)"/>
+  </g>
+  <path d="M0 293Q182 320 354 372H0ZM1440 290Q1285 302 1083 372H1440Z" fill="#133c3e"/>
+</svg>

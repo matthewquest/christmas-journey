@@ -4,7 +4,7 @@ This project discusses a religious and cultural holiday, and it republishes hist
 
 ## Expected
 
-- Comment on the deck, the sources, and the skill. Be specific.
+- Comment on the deck and its sources. Be specific.
 - Assume a correction about a date, a place, or a credit is made in good faith.
 - Give people room to describe their own Christmas practice without turning a review into a debate about whose practice is real.
 

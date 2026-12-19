@@ -1,23 +1,14 @@
 # Roadmap
 
-## Now — v0, the deck
+## Published
 
-- [x] Publish the v15 PowerPoint file
-- [x] Record the section list separately from the slide file
-- [x] State which license applies, and which embedded media it does not cover
-- [ ] Fill the Rights column in `ATTRIBUTION.md` from the original sources
-- [ ] Add a rendered preview only after the image rights are known
+[PowerPoint v15](../decks/christmas-journey/README.md) contains 15 animated slides in English. Its filename and contents stay fixed so existing links keep working.
 
-## Next — skill that can read this specimen
+## Next steps
 
-- [ ] Write `.cursor/skills/christmas-journey/SKILL.md` against [skill.md](skill.md)
-- [ ] Run it on v15 and keep a short note of what it reproduced and what it missed
-- [ ] Point `deck.yml` `skill:` at that skill
+- Verify the original sources and usage terms for the images in [ATTRIBUTION.md](../ATTRIBUTION.md).
+- Review the usage terms for each image before expanding the [preview gallery](../README.md).
 
-## Later — skill that can author the next deck
+## Future skill
 
-- [ ] Add or revise one section from a brief, as a new version file
-- [ ] Keep captions and the attribution checklist in the same change
-- [ ] Put any deck over the GitHub file-size comfort zone on a Release instead of in Git history
-
-No dates. The skill waits until the behavior is real.
+The [skill proposal](skill.md) describes a future tool for revising the deck. No skill is available to install. The first version will be tested against v15 before release.

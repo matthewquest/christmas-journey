@@ -1,11 +1,10 @@
 # Changelog
 
-## Unreleased
+## Project updates
 
-- Project frame for the deck and for the skill that is not ready yet.
-- No skill package.
+- Added an illustrated homepage, three slide previews and an English slide index.
+- Added a SHA-256 checksum for the original PowerPoint file.
 
 ## v15
 
-- First published file: `decks/christmas-journey/Christmas_Journey_15_Stops_v15_Professional_Layout_Final.pptx`.
-- 15 widescreen slides. English title in the file properties: A Christmas Journey.
+- First public edition of [A Christmas Journey](decks/christmas-journey/README.md), with 15 animated widescreen slides in English.

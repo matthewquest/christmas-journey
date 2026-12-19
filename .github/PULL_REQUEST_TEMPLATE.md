@@ -1,10 +1,7 @@
-## What
+## Summary
 
-## Deck, docs, or skill
+What changed and why? Include the slide number or related issue when relevant.
 
-- [ ] Deck version (new file, `deck.yml`, `CHANGELOG.md`)
-- [ ] Attribution updated if media or captions changed
-- [ ] Skill contract only (`docs/skill.md`) — no `SKILL.md` added
-- [ ] Skill package, and the acceptance checks in `docs/skill.md` are true
+## Verification
 
-## Notes
+How did you check the change? For new or corrected media, link the source and describe its usage terms.
