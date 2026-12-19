@@ -2,7 +2,7 @@
 
 The table lists captions and credits visible in [v15](decks/christmas-journey/README.md). Slide numbers refer to the main scene during playback. **Unknown** means the original usage terms still need verification. See the [notice](NOTICE) for the scope of CC BY 4.0.
 
-The [homepage](README.md) previews slides 4, 10 and 13 from the PowerPoint file. The winter village banner is an original illustration for this repository.
+The [homepage](README.md) contains static previews of slides 4 and 13 and an animated excerpt from a revised working copy. The excerpt may contain third-party media subject to separate terms. Its source deck is not yet the published download. The winter village banner is an original illustration for this repository.
 
 [Suggest a source or correction](https://github.com/matthewquest/christmas-journey/issues/new?template=attribution.yml) with a link to the original work.
 
