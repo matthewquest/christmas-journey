@@ -8,7 +8,7 @@ Follow Santa’s sleigh through snowy villages, festive markets and moonlit moun
 
 **15 slides · Native PowerPoint animation · English · 16:9**
 
-[**Download PowerPoint (v15 · 91 MiB)**](https://github.com/matthewquest/christmas-journey/raw/refs/heads/main/decks/christmas-journey/Christmas_Journey_15_Stops_v15_Professional_Layout_Final.pptx) &nbsp; · &nbsp; [Explore all 15 slides](decks/christmas-journey/README.md)
+[**Download PowerPoint (v15.1 · 91 MiB)**](https://github.com/matthewquest/christmas-journey/raw/refs/heads/main/decks/christmas-journey/christmas-journey.pptx) &nbsp; · &nbsp; [Explore all 15 slides](decks/christmas-journey/README.md)
 
 <sub>Free to explore. Third-party media have separate rights; see the [image credits](ATTRIBUTION.md) before reuse.</sub>
 
@@ -22,7 +22,7 @@ Follow Santa’s sleigh through snowy villages, festive markets and moonlit moun
   <img src="https://raw.githubusercontent.com/matthewquest/christmas-journey/main/docs/assets/Christmas-Journey-Preview-v2%20%282%29.gif" width="640" alt="Animated PowerPoint preview: Santa and his reindeer travel through festive scenery and fly into the Christmas night.">
 </p>
 
-<p align="center"><em>Experience the Christmas magic — a looping preview captured from a PowerPoint slideshow of a revised working copy. The downloadable edition is listed below.</em></p>
+<p align="center"><em>Experience the Christmas magic — a looping preview captured from an earlier PowerPoint slideshow. Some imagery may differ from the current download.</em></p>
 
 The story unfolds through connected scenes rather than isolated slides. Santa and his reindeer carry the audience from one Christmas tradition to the next, with moments to stop, discover and continue.
 
@@ -60,7 +60,7 @@ The story unfolds through connected scenes rather than isolated slides. Santa an
 
 ## Take the journey yourself
 
-1. [Download the PowerPoint file](https://github.com/matthewquest/christmas-journey/raw/refs/heads/main/decks/christmas-journey/Christmas_Journey_15_Stops_v15_Professional_Layout_Final.pptx).
+1. [Download the PowerPoint file](https://github.com/matthewquest/christmas-journey/raw/refs/heads/main/decks/christmas-journey/christmas-journey.pptx).
 2. Open it in desktop Microsoft PowerPoint.
 3. Choose **Slide Show → From Beginning** and advance through the scenes.
 
@@ -73,7 +73,7 @@ For the intended experience, use desktop Microsoft PowerPoint rather than a brow
 | Aspect ratio | 16:9 |
 | Language | English |
 | Fonts | Avenir Next, Baskerville |
-| Version | v15 · 91 MiB |
+| Version | v15.1 · 91 MiB |
 
 [File checksum and manifest](decks/christmas-journey/README.md)
 
@@ -87,7 +87,7 @@ Created by [Matthew](https://github.com/matthewquest).
 
 [CC BY 4.0](LICENSE) covers the original wording and arrangement that the contributors can license. Please credit the project and note any changes.
 
-> [A Christmas Journey, v15](https://github.com/matthewquest/christmas-journey) by the project contributors · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+> [A Christmas Journey, v15.1](https://github.com/matthewquest/christmas-journey) by the project contributors · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 **Third-party media in the slides and previews have separate terms.** Some rights remain unverified. Check the [image credits](ATTRIBUTION.md) and [notice](NOTICE) before redistributing the deck or reusing its pictures. The project does not grant blanket permission to redistribute third-party media, including those visible in the animated preview.
 
